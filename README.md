@@ -62,3 +62,4 @@ Set your input gain before touching the EQ. The preamp is the whole point of a c
 Plugin Alliance and Brainworx are trademarks of their respective owners. The Amek 9099 name and analog console heritage belong to their rights holders. This page is an independent, unaffiliated write-up and does not represent the manufacturer.
 
 <!-- m:cfaba8bb25 -->
+
